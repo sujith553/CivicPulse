@@ -71,8 +71,6 @@ Visitors and recruiters can explore the deployed application or test locally wit
 - **Dynamic Recharts Charts:** Interactive donut and pie charts showing status distribution (`Pending`, `In Progress`, `Resolved`) and color-coded category frequency histograms (`Road`, `Garbage`, `Water Leakage`, `Electricity`).
 - **Administrative Telemetry:** High-level metrics showing total volume, resolution rate, and open backlog.
 - 
-
-
 ---
 
 ## 🏗️ System Architecture
